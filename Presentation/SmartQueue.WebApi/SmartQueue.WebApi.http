@@ -1,0 +1,6 @@
+@SmartQueue.WebApi_HostAddress = http://localhost:5090
+
+GET {{SmartQueue.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

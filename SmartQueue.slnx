@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/SmartQueue.Application/SmartQueue.Application.csproj" />
+    <Project Path="Core/SmartQueue.Domain/SmartQueue.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/SmartQueue.Infrastructure/SmartQueue.Infrastructure.csproj" />
+    <Project Path="Infrastructure/SmartQueue.Persistence/SmartQueue.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/SmartQueue.WebApi/SmartQueue.WebApi.csproj" />
+  </Folder>
+</Solution>
